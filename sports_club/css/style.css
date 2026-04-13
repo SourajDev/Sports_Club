@@ -1,0 +1,53 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    background: linear-gradient(138deg,rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+    
+}
+
+#athleteForm{
+/* background-color: green; */
+width: 500px;
+height: 700px;
+display: flex;
+justify-content: center;
+}
+
+#athleteForm input{
+    width: 260px;
+    height: 36px;
+}
+.step-active{
+    /* background-color: red; */
+    line-height: 50px;
+}
+.step-active input
+{
+border-radius: 18px;
+}
+.step-active input::placeholder{
+    
+    text-align: center;
+}
+.step-active input{
+    text-align: center;
+}
+#sub{
+    width: 120px;
+    height: 35px;
+    font-size: 16px;
+    border: none;
+    text-align: center;
+    border-radius: 25px;
+    margin-left: 70px;
+    margin-top: 18px;
+}
+table{
+    border: 5px solid green;
+}

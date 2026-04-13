@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Document</title>
+</head>
+<body>
+   <form id="athleteForm" method="post" action="./backend/api/register.php" enctype="multipart/form-data">
+    
+    <div class="step-active">
+        <h2 align="center">Personal Details</h2>
+        <input type="text" name="full_name" placeholder="Full Name" required><br>
+        <input type="text" name="guardian" placeholder="Gardian_name" required><br>
+        <input type="address" name="address" placeholder="Enter your Address" required><br>
+        <input type="text" name="club" placeholder="Enter Your Club" required><br>
+        <input type="text" name="compitition" placeholder="Enter Your compitition" required><br>
+        <input type="date" name="dob" id="dob" required><br>
+        <input type="number" name="age" id="age" readonly><br>
+        <input type="number" name="mobile" id="mobile" placeholder="Mobile" required><br>
+        <input type="file" id="file" name="photo"><br>
+        <input type="email" name="email" placeholder="Enter Your Email" required><br>
+        <button type="submit" id="sub">Submit</button>
+        <script src="js/form.js"></script>
+    </div>
+
+</form>
+</body>
+</html>
